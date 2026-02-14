@@ -1,0 +1,6 @@
+{
+  "name": "synaptic",
+  "$schema": "https://unpkg.com/partykit/schema.json",
+  "main": "partykit/server.ts",
+  "compatibilityDate": "2026-02-14"
+}
